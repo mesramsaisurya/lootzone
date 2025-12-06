@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LootZone",
+  "description": "Drop. Loot. Win. The premier Neon/Cyberpunk tournament platform for competitive mobile gamers. Verify your rank, join high-stakes matches, and win big.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
